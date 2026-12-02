@@ -12,6 +12,8 @@
   <link rel="stylesheet" href="style.css?v=app-theme-1">
   <title>RAG Notepad — See what your document search finds.</title>
 <script src="site-theme.js?v=1"></script>
+<link rel="stylesheet" href="screenshot-viewer.css">
+<script src="screenshot-viewer.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -26,11 +28,11 @@
         <h1>See what your document search finds.</h1>
         <p class="intro">Import documents, compare retrieval methods and follow each result back to its source in a Windows desktop workbench.</p>
         <a class="button" href="#features">Explore features</a>
-        <figure><picture><source media="(prefers-color-scheme: dark)" srcset="assets/workspace.png"><img src="assets/workspace-light.webp" alt="RAG Notepad retrieval playground" fetchpriority="high" data-dark-src></picture></figure>
+        <figure><a class="screenshot-trigger" data-screenshot data-theme-image href="assets/workspace-light.webp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/workspace.png"><img src="assets/workspace-light.webp" alt="RAG Notepad retrieval playground" fetchpriority="high" data-dark-src></picture></a></figure>
       </div>
     </section>
     <section class="wrap features" id="features" aria-label="App features">
-      <div class="split"><div><h2>Search one corpus in different ways</h2><p>Compare keyword, vector and hybrid search on the same project. Use source citations and document offsets to see what each query retrieves.</p></div><picture><source media="(prefers-color-scheme: dark)" srcset="assets/detail.png"><img src="assets/chunking-light.webp" alt="RAG Notepad chunking playground" loading="lazy" data-dark-src></picture></div>
+      <div class="split"><div><h2>Search one corpus in different ways</h2><p>Compare keyword, vector and hybrid search on the same project. Use source citations and document offsets to see what each query retrieves.</p></div><a class="screenshot-trigger" data-screenshot data-theme-image href="assets/chunking-light.webp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/detail.png"><img src="assets/chunking-light.webp" alt="RAG Notepad chunking playground" loading="lazy" data-dark-src></picture></a></div>
       <div class="pair"><article><h2>Tune how documents are split</h2><p>Inspect extracted text and compare chunking settings before rebuilding your index. See how changes affect the passages returned.</p></article><article><h2>Evaluate with repeatable queries</h2><p>Run sample or project evaluations to compare retrieval results. Start offline with the bundled sample corpus and add a generation provider if your workflow needs one.</p></article></div>
     </section>
   </main>
